@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Suyash Vikas Pawar
 
-<!--
-**spdevsecops-30/spdevsecops-30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevSecOps and cybersecurity fresher, studying at C-DAC ACTS, Pune.
 
-Here are some ideas to get you started:
+**Portfolio:** https://spdevsecops-30.github.io
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- [SafeShip](https://github.com/spdevsecops-30/safeship): safe release pipeline with automatic rollback
+- [KavachLoop](https://github.com/spdevsecops-30/kavachloop): AI threat detection pipeline with ELK
+- [CloudShield-CAONT](https://github.com/spdevsecops-30/cloudshield-caont-BE-): secure cloud storage
+
+### Skills
+Jenkins, Docker, Kubernetes, Trivy, ELK, Wazuh, Snort, AWS, Linux, Python
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/suyash-pawar-520b77324)
